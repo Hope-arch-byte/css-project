@@ -1,0 +1,37 @@
+#heading1{
+    color:cornflowerblue;
+    background-color: black;
+}
+#para1{
+    color: azure;
+    background-color: blueviolet;
+    height: 100px;
+}
+#para2{
+    color: chartreuse;
+    background-color: darksalmon;
+    height: 70px;
+}
+#para3{
+    color: aqua;
+    background-color:darkred;
+    height: 80px;
+}
+.welcome1{
+    color: red;
+    background-color: cyan;
+    height: 50px;
+}
+#d1{
+    color: black;
+    background-color: brown;
+    height: 50px;
+}
+#d2{
+    color: aqua;
+    background-color: blue;
+    height: 50px;
+}
+body{
+    background-image: url("../images/background.webp");
+}

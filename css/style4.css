@@ -1,0 +1,33 @@
+#d1{
+    background-color: black;
+    padding: 70px;
+    margin-left: 150px;
+    margin-right: 150px;
+}
+#d2{
+    background-color: white;
+    padding: 7px;
+    margin-left: 150px;
+    margin-right: 150px;
+
+}
+#d3{
+    background-color: red;
+    padding: 70px;
+    margin-left: 150px;
+    margin-right: 150px;
+}
+#d4{
+    background-color: green;
+    padding: 70px;
+    margin-left: 150px;
+    margin-right: 150px;
+}
+body{
+    background-color: dimgrey;
+}
+#img{
+    margin-left: 350px;
+    padding-left: 50px;
+    margin-bottom: -380px;
+}
